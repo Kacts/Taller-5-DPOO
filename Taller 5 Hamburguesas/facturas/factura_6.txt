@@ -1,0 +1,7 @@
+Cliente: Cliente 4
+Dirección: Dirección 4
+----------------
+----------------
+Precio Neto:  0
+IVA:          0
+Precio Total: 0

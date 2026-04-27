@@ -1,0 +1,7 @@
+Cliente: María López
+Dirección: Carrera 5
+----------------
+----------------
+Precio Neto:  0
+IVA:          0
+Precio Total: 0

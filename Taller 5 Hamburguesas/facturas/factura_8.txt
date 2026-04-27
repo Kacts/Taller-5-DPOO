@@ -1,0 +1,10 @@
+Cliente: Juan García
+Dirección: Calle 123
+----------------
+corral
+    +lechuga                1000
+            15000
+----------------
+Precio Neto:  15000
+IVA:          2850
+Precio Total: 17850
